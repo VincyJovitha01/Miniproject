@@ -1,83 +1,54 @@
-## Polypharmacy Side-Effects Risk Predictor 
-Polypharmacy Side Effects Risk Predictor Using Hybrid Quantum-Classical Machine Learning
-A quantum-enhanced predictive system designed to identify adverse drug interactions in patients taking multiple medications, improving clinical decision-making and patient safety.
+## ResearchGenAI
+ResearchGenAI: A Multi-Agent AI Research & Development Assistant
+An intelligent, source-grounded research assistant designed to automate PDF ingestion, knowledge graph construction, multi-agent literature critique, and code prototyping.
 
 ## About
-The Polypharmacy Side Effects Risk Predictor is an innovative healthcare AI system that leverages hybrid quantum-classical machine learning to predict potential adverse effects from drug combinations. Traditional pharmacovigilance methods struggle with the exponential complexity of multi-drug interactions and limited clinical data. This project addresses these challenges by implementing quantum machine learning algorithms that can process high-dimensional pharmacological data more efficiently than classical approaches. The system analyzes molecular structures, drug-target interactions, and clinical profiles to provide real-time risk assessments, empowering healthcare professionals to make safer prescription decisions and prevent harmful drug interactions.
+ResearchGenAI is a full-stack, multi-agent AI system that streamlines academic and technical literature workflows. Traditional research tools require manual reading, fragmented note-taking, and separate environments for validating ideas and writing code. This project addresses those challenges by orchestrating specialized AI agents using LangGraph and Groq LPU inference to ingest research PDFs, extract structured knowledge graphs, simulate Researcher/Peer-Reviewer critiques, and generate sandboxed implementation prototypes—all streamed in real time to an interactive web interface.
 
 ## Features
-Implements hybrid quantum-classical neural networks for enhanced pattern recognition
+Multi-agent orchestration powered by LangGraph for modular research workflows
 
-Quantum feature encoding for exponential representation of molecular data
+Automated PDF parsing and ingestion using PyMuPDF
 
-Real-time risk prediction with confidence scoring
+Structured knowledge graph construction and visualization with NetworkX
 
-Interactive dashboard for clinical decision support
+Dual-persona ideation and critique (Researcher & Peer-Reviewer agents)
 
-High scalability with cloud quantum computing integration
+Automated code architecting and sandboxed evaluation metrics
 
-Privacy-preserving federated learning capabilities
+Real-time Server-Sent Events (SSE) streaming for responsive feedback
 
-Multi-class risk classification (Low, Moderate, High)
+FastAPI backend deployed on Render with a Next.js 16.4.6 frontend
 
-Alternative drug suggestion engine
-
-Automated report generation for clinical documentation
+Source-aware responses grounded directly in uploaded research papers
 
 ## Requirements
-Operating System: Windows 10/11, Ubuntu 20.04+, or macOS for quantum simulation compatibility
+Operating System: Windows 10/11, Ubuntu 20.04+, or macOS
 
-Development Environment: Python 3.8+ with Anaconda/Miniconda distribution
+Development Environment: Python 3.10+ with virtual environment (`venv`) and Node.js 18+
 
-Quantum Computing Frameworks: PennyLane 0.30+, Qiskit 0.45+ for quantum circuit implementation
+Agent & LLM Frameworks: LangGraph, Groq API (LPU inference)
 
-Machine Learning Libraries: PyTorch 2.0+, TensorFlow 2.12+, scikit-learn 1.3+
+Document & Graph Processing: PyMuPDF, NetworkX
 
-Chemistry Libraries: RDKit 2023.3+, Open Babel for molecular processing
+Backend Framework: FastAPI with Uvicorn
 
-Web Framework: Flask 2.3+ or FastAPI for API deployment
+Frontend Framework: Next.js 16.4.6 (with Turbopack), React, Tailwind CSS, lucide-react
 
-Database: PostgreSQL 14+ with chemical extension support
-
-Quantum Simulators: Pennylane's default.qubit, IBM Quantum Experience (optional hardware access)
-
-Additional Dependencies: NumPy, Pandas, Plotly, Streamlit for visualization, Docker for containerization
-## System Architecture
-<img width="1992" height="2968" alt="deepseek_mermaid_20251213_6f2465" src="https://github.com/user-attachments/assets/48fc71d9-20d0-49e1-9bdc-06c37e1cf949" />
-
-## Output
-
-#### Output1 -  Home Page
-
-<img width="1351" height="782" alt="image" src="https://github.com/user-attachments/assets/14fa44e1-8536-44e6-8625-b989febb7fb2" />
-
-#### Output2 - Converting into SMILES
-<img width="1198" height="837" alt="image" src="https://github.com/user-attachments/assets/eed4193e-9eae-45fe-9bb3-3f209e313a64" />
-
-<img width="649" height="331" alt="Screenshot 2025-10-24 121325" src="https://github.com/user-attachments/assets/a0fec330-4752-46bf-8536-39224c25bfd2" />
-
+Deployment & Version Control: Git/GitHub, Render (backend), Vercel (optional frontend)
 
 ## Results and Impact
-The experimental results demonstrate that the hybrid quantum–classical model achieves performance comparable to classical baselines, validating the feasibility of applying quantum machine learning to drug–drug interaction risk prediction. Although predictive accuracy remains modest, the system successfully models complex molecular relationships using variational quantum circuits.
+Evaluations conducted using sample research papers (including emotion recognition comparative analysis and privacy-preserving multi-objective autoencoder approaches) demonstrate that ResearchGenAI reliably extracts core concepts, builds coherent knowledge graphs, and produces actionable critique and code prototypes via real-time SSE streaming.
 
-This project highlights the potential of hybrid quantum machine learning in computational pharmacology and provides a foundation for future exploration involving deeper quantum circuits, advanced feature encoding strategies, and real quantum hardware execution.
+This project highlights the potential of source-grounded, multi-agent LLM orchestration in accelerating academic R&D and provides a foundation for future extensions such as broader document formats, expanded sandbox environments, and collaborative research workspaces.
 
 ## Articles published / References
-1. M. Zitnik, M. Agrawal, and J. Leskovec, “Modeling polypharmacy side effects with graph convolutional networks,” Bioinformatics, vol. 34, no. 13, pp. i457–i466, 2018.
+1. A. Vaswani et al., “Attention is all you need,” Advances in Neural Information Processing Systems, vol. 30, 2017.
 
-2. S. Lloyd, M. Mohseni, and P. Rebentrost, “Quantum algorithms for supervised and unsupervised machine learning,” arXiv preprint arXiv:1307.0411, 2013.
+2. P. Lewis et al., “Retrieval-augmented generation for knowledge-intensive NLP tasks,” Advances in Neural Information Processing Systems, vol. 33, pp. 9459–9474, 2020.
 
-3. K. Mitarai, M. Negoro, M. Kitagawa, and K. Fujii, “Quantum circuit learning,” Physical Review A, vol. 98, no. 3, pp. 032309, 2018.
+3. S. Yao et al., “ReAct: Synergizing reasoning and acting in language models,” International Conference on Learning Representations (ICLR), 2023.
 
-4. E. Öztürk, G. S. Yildirim, and B. K. Aksakalli, “Deep learning-based prediction of drug–drug interactions using molecular fingerprints,” Computational Biology and Chemistry, vol. 88, pp. 107354, 2020.
+4. Q. Wu et al., “AutoGen: Enabling next-gen LLM applications via multi-agent conversation,” arXiv preprint arXiv:2308.08155, 2023.
 
-5. J. Tang, A. Karatzoglou, N. Wang, and Q. Zhang, “Hybrid quantum-classical machine learning for biomedical data classification,” IEEE Transactions on Neural Networks and Learning Systems, vol. 33, no. 10, pp. 5561–5573, 2022.
-
-6. A. K. Sahu and S. Pradhan, “Drug–target interaction prediction using deep learning and graph neural networks,” IEEE Access, vol. 9, pp. 76309–76322, 2021.
-
-7. F. Imran, J. Li, and R. Walters, “Quantum computing in healthcare: Challenges and opportunities,” IEEE Access, vol. 10, pp. 84415–84429, 2022.
-
-
-
-
-
+5. LangChain Inc., “LangGraph: Build resilient language agents as graphs,” Technical Documentation, 2024.
